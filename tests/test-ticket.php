@@ -1,6 +1,9 @@
 <?php
 
+
+
 require_once __DIR__ . '/../src/Ticket.php';
+require_once __DIR__ . '/helpers.php';
 
 $ticket1 = new Ticket(
     1,
@@ -18,12 +21,16 @@ $ticket2 = new Ticket(
     'ouvert'
 );
 
-echo "Ticket 1 : " . $ticket1->title . " (id " . $ticket1->id . ")" . PHP_EOL;
-echo "Ticket 2 : " . $ticket2->title . " (id " . $ticket2->id . ")" . PHP_EOL;
+echo 'Ticket 1 : ' . $ticket1->getTitle() . ' (id ' . $ticket1->getId() . ')' . PHP_EOL;
+echo 'Ticket 2 : ' . $ticket2->getTitle() . ' (id ' . $ticket2->getId() . ')' . PHP_EOL . PHP_EOL;
 
-// Vérification de l'indépendance des objets
-$ticket1->title = 'Ordinateur en panne';
+check('T01 - un ticket est instancié', $ticket1 instanceof Ticket);
+check('T02 - les identifiants sont différents', $ticket1->getId() !== $ticket2->getId());
+check('T02 - les titres sont différents', $ticket1->getTitle() !== $ticket2->getTitle());
+check('T02 - les priorités sont indépendantes', $ticket1->getPriority() === 'haute' && $ticket2->getPriority() === 'normale');
 
-echo PHP_EOL . "Après modification du ticket 1 :" . PHP_EOL;
-echo "Ticket 1 : " . $ticket1->title . PHP_EOL;
-echo "Ticket 2 : " . $ticket2->title . PHP_EOL;
+$ticket1->changeTitle('Ordinateur en panne');
+check('Modifier le ticket 1 ne modifie pas le ticket 2', $ticket2->getTitle() === "Impossible d'accéder à la messagerie");
+check('Le ticket 1 a bien été modifié', $ticket1->getTitle() === 'Ordinateur en panne');
+
+summary();
