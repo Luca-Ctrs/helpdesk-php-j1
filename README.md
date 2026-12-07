@@ -62,3 +62,8 @@ helpdesk/
 
 - Association du dépôt GitHub : l'URL du dépôt distant avait été saisie sans `https://`, ce qui
   provoquait l'erreur « does not appear to be a git repository ». Corrigée avec `git remote set-url`.
+
+
+## Easter Egg caché dans un commentaire d'une ligne de code
+
+- 48.
