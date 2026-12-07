@@ -12,8 +12,3 @@
 |             | Nom                  | Modifier l'e-mail         |
 |             | Prénom               | Obtenir le nom complet    |
 |             | E-mail               |                           |
-
-## Remarques
-
-- Le ticket et l'utilisateur sont deux objets distincts : leurs informations ne sont pas mélangées.
-- Aucune base de données ni interface HTML à ce stade : les objets existent en mémoire.
