@@ -11,6 +11,7 @@ function check(string $label, bool $condition): void
     }
 }
 
+
 function expectException(string $label, callable $callback, string $class = InvalidArgumentException::class): void
 {
     try {

@@ -18,7 +18,7 @@ sans base de données ni interface web.
 php index.php              # scénario Helpdesk complet
 php tests/run-all.php      # tous les tests
 php tests/test-ticket.php  # un test précis
-php -l src/Ticket.php      # contrôle de syntaxe d'un fichier
+php -l src/Ticket.php      # contrôle de syntaxe d'un fichier précis
 ```
 
 ## Modélisation

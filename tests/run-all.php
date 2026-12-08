@@ -15,6 +15,7 @@ foreach ($files as $file) {
     }
 }
 
+
 echo PHP_EOL . '=====================================' . PHP_EOL;
 echo $failed === 0
     ? 'Tous les fichiers de test sont passés.' . PHP_EOL

@@ -1,5 +1,6 @@
 # Bilan du Jour 1 – Questions de recul
 
+
 **1. Quelle est la différence entre une classe et un objet ?**
 Une classe est un modèle qui décrit les propriétés et les comportements d'un type d'élément
 (par exemple `Ticket`). Un objet est une instance concrète de ce modèle, créée avec `new`,

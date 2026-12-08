@@ -36,6 +36,7 @@ check('T05 - priorité « critique » acceptée', $ticket->getPriority() === 'cr
 expectException('État inconnu refusé', function () use ($ticket) {
     $ticket->changeStatus('termine');
 });
+
 $ticket->changeStatus('en_cours');
 check('État « en_cours » accepté', $ticket->getStatus() === 'en_cours');
 

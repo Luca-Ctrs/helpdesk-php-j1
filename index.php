@@ -4,7 +4,6 @@ require_once __DIR__ . '/src/Ticket.php';
 
 echo 'Bienvenue dans le projet Helpdesk !' . PHP_EOL . PHP_EOL;
 
-
 $tickets = [
     new Ticket(1, 'Ordinateur ne démarre plus', "Le PC reste sur un écran noir au démarrage.", 'haute', 'ouvert'),
     new Ticket(2, 'Problème de connexion Wi-Fi', 'Le Wi-Fi se déconnecte toutes les dix minutes.', 'normale', 'ouvert'),
@@ -17,7 +16,6 @@ foreach ($tickets as $ticket) {
     $ticket->display();
     echo PHP_EOL;
 }
-
 
 
 $tickets[1]->changePriority('haute');

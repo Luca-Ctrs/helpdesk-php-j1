@@ -1,5 +1,6 @@
 # Modélisation du projet Helpdesk
 
+
 | Objet       | Propriétés possibles | Comportements possibles   |
 |-------------|----------------------|---------------------------|
 | Ticket      | Identifiant          | Afficher les informations |

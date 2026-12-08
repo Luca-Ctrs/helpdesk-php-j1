@@ -15,6 +15,7 @@ class Utilisateur
         $this->email = self::validateEmail($email);
     }
 
+    
     public function getId(): int
     {
         return $this->id;

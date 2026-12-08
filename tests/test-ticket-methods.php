@@ -13,6 +13,7 @@ $ticket = new Ticket(
     'ouvert'
 );
 
+
 echo '--- Avant les modifications ---' . PHP_EOL;
 $ticket->display();
 

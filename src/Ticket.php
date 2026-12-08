@@ -114,6 +114,7 @@ class Ticket
         return $status;
     }
 
+    
     private static function validatePriority(string $priority): string
     {
         if (!in_array($priority, ['basse', 'normale', 'haute', 'critique'], true)) {
